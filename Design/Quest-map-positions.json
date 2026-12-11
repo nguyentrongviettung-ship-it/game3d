@@ -1,0 +1,90 @@
+{
+  "scene": "Assets/Scenes/MainScene.unity",
+  "routeId": "7901000000000000001",
+  "positions": {
+    "0": {
+      "position": [
+        -28.48,
+        5.33,
+        -21
+      ],
+      "oldY": 1.05,
+      "name": "Ghi chú trên bàn phòng học đầu hành lang",
+      "anchor": "ban_giao_vien instance 2058639812"
+    },
+    "1": {
+      "position": [
+        -26.79,
+        5.135,
+        5.95
+      ],
+      "oldY": 1.05,
+      "name": "Chìa khóa trên bàn gần tủ sắt",
+      "anchor": "ban_giao_vien instance 381462177"
+    },
+    "2": {
+      "position": [
+        -23.64,
+        5.2,
+        8.86
+      ],
+      "oldY": 1.1,
+      "name": "Ổ khóa tại tay nắm tủ sắt",
+      "wall": true,
+      "anchor": "TuSat instance 306795543"
+    },
+    "3": {
+      "position": [
+        -23.45,
+        5.34,
+        9.08
+      ],
+      "oldY": 1.1,
+      "name": "Cầu chì trong ngăn tủ bên cánh mở",
+      "anchor": "TuSat instance 306795543"
+    },
+    "4": {
+      "position": [
+        -23.95,
+        5.52,
+        2.64
+      ],
+      "oldY": 1.2,
+      "name": "Công tắc trên tường gần cửa khu tủ sắt",
+      "wall": true,
+      "anchor": "CuaKinh instance 1468249614"
+    },
+    "5": {
+      "position": [
+        3.55,
+        5.52,
+        -21.43
+      ],
+      "oldY": 1.2,
+      "name": "Bàn phím cạnh cửa phòng cuối",
+      "wall": true,
+      "anchor": "Double door instance 1944662586"
+    },
+    "6": {
+      "position": [
+        7.64,
+        5.33,
+        -20.91
+      ],
+      "oldY": 1.05,
+      "name": "Thẻ xe trên bàn phòng cuối",
+      "anchor": "ban_giao_vien instance 1670877396"
+    },
+    "7": {
+      "position": [
+        -22.94,
+        6.05,
+        -6.61
+      ],
+      "oldY": 1.6,
+      "name": "EXIT tại lối cầu thang gần điểm xuất phát",
+      "wall": true,
+      "anchor": "Player/stair landing"
+    }
+  }
+}
